@@ -1,0 +1,118 @@
+
+/* Suse Mono */
+@import url('https://fonts.googleapis.com/css2?family=SUSE+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@font-face {
+    font-family: 'SUSE Mono';
+    src: url(fonts/SUSEMono-VariableFont_wght.ttf);
+}
+/* Climate Crisis */
+@import url('https://fonts.googleapis.csom/css2?family=Climate+Crisis:YEAR@1979&family=SUSE+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@font-face {
+    font-family: 'Climate Crisis';
+    src: url(fonts/ClimateCrisis-Regular-VariableFont_YEAR.ttf);
+}
+
+/* colors */
+:root {
+    --black: #0c0c0c;
+    --dark-gray: #1a1a1a;
+    --gray: #2c2c2c;
+    --white: #f2f2f2;
+    --off-white: #d4d5dc;
+    --dark-pink: #902a40;
+    --pink: #ff7777;
+    --pink-highlight: #ff8d8d;
+    --mint-green: #7dffbe;
+    --confirm: #58ff7f;
+    --deny: #ff5454;
+}
+
+* {
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+    margin: 0px;
+}
+
+/* sections of the website */
+body {
+    background-color: var(--black);
+}
+
+header {
+    display: fixed;
+    background-color: var(--dark-gray);
+    width: 100vw;
+    padding: 10px 15px;
+
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    gap: 15px;
+}
+
+main {
+    padding: 10px 15px ;
+}
+
+/* text */
+* {
+    font-family: 'SUSE Mono', monospace;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: -2%;
+    color: var(--white);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Bebas Neue';
+    letter-spacing: 0%;
+    color: var(--pink);
+}
+h1 {font-size: 5.5em; letter-spacing: -2%;}
+h2 {font-size: 4.5em; letter-spacing: -1%;}
+h3 {font-size: 4em; letter-spacing: -1%;}
+h4 {font-size: 3.5em; letter-spacing: -1%;}
+h5 {font-size: 3em; letter-spacing: -1%;}
+h6 {font-size: 2.5em; letter-spacing: -1%;}
+p {font-size: 1em; text-align: justify; line-height: 1.5em;}
+small{font-size: 0.8em; text-align: justify; color: var(--off-white);}
+
+/* components */
+header a {
+    font-size: 1.2em;
+    color: var(--pink);
+    text-decoration: none;
+    transition: 0.2s;
+}
+header a:hover {
+    color: var(--pink-highlight);
+    cursor: pointer
+}
+
+button {
+    font-size: 1.2em;
+    color: var(--white);
+    background-color: var(--pink);
+    border: none;
+    padding: 7px 25px;
+    margin: 10px 0px;
+    transition: 0.2s;
+}
+button:hover {
+    cursor: pointer;
+    background-color: var(--pink-highlight);
+    transform: translateY(-5px);
+    box-shadow: 0px 5px 20px var(--dark-pink);
+}
+
+#kisch {
+    font-size: 2.5em;
+    font-family: 'Climate Crisis';
+}
