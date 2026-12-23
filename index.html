@@ -12,26 +12,169 @@
 <body>
     <!--Header + navbar of the website-->
     <header>
+
         <a id="kisch" href="#kisch">КИШ</a>
         <nav>
             <a href="kijam.html">KИJAM</a>
             <a href="loja.html">LOJA</a>
             <a href="contacto.html">CONTACTO</a>
-            <a onclick="openCart()"><img src="images/shopping-cart.svg" height="35px"></a>
+            <a onclick="openCart()"><img src="images/shopping-cart.svg" height="35px" alt="Shopping Cart Icon"></a>
         </nav>
+
     </header>
 
+    <!--Main body-->
+
     <main>
-        <h1>Título H1</h1>
-        <h2>Título H2</h2>
-        <h3>Título H3</h3>
-        <h4>Título H4</h4>
-        <h5>Título H5</h5>
-        <h6>Título H6</h6>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque consectetur, lectus non tristique tristique, justo purus tristique turpis, ac ullamcorper lorem diam non est. Vestibulum lobortis risus a risus aliquam mattis. Integer lacinia dictum nulla, et mollis libero malesuada vel. Etiam venenatis ipsum ut nulla laoreet tincidunt.</p>
-        <small>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque consectetur, lectus non tristique tristique, justo purus tristique turpis, ac ullamcorper lorem diam non est. Vestibulum lobortis risus a risus aliquam mattis. Integer lacinia dictum nulla, et mollis libero malesuada vel. Etiam venenatis ipsum ut nulla laoreet tincidunt.</small>
-        <br><button>CLICK ME!</button>
+
+         <!--Hero section-->
+        <section id="hero">
+
+            <div id="heroContainer">
+                <img src="images/HeroImage.jpg" alt="">
+            </div>
+            
+            <aside id="heroAside">
+                <section id="heroText">
+                    <h1>O NOVO EVENTO QUE REÚNE TODA</h1><br>
+                    <h1>A TUA MÚSICA FAVORITA</h1>
+                    <p>Descobre mais sobre o KИJAM, incluindo vendedores, música e muito mais do que podes esperar!</p>
+                </section>
+                <button class="mainBtn">JUNTA-TE</button>
+            </aside>
+
+        </section>
+
+        <!-- Carousel -->
+        <section id="carouselSection">
+
+            <h3>Em Destaque</h3>
+
+            <input class="arrowBtn" id="leftArrow" type="image" src="images/arrow.svg" onclick="scrollToLeft()"/>
+            <input class="arrowBtn" id="rightArrow" type="image" src="images/arrow.svg" onclick="scrollToRight()"/>
+
+            <nav id="carousel">
+
+                <!-- item 1 -->
+                <span class="item" id="item">
+
+                    <img src="images/smiths.jpg" alt="capa do álbum 'The Smiths'" height="250px">
+
+                    <aside class="itemInfo">
+                        <div>
+                            <em><h5>The Smiths</h5></em>
+                            <p>The Smiths</p>
+                        </div>
+                        <div>
+                            <small>20 de fevereiro de 1984</small>
+                            <hr>
+                            <p>VINIL – Rock</p>
+                            <hr>
+                            <div>
+                                <button class="carouselBtn">COMPRAR</button>
+                            </div>
+                        </div>
+                    </aside>
+
+                </span>
+
+                <!-- item 2 -->
+                <span class="item">
+
+                    <img src="images/smiths.jpg" alt="capa do álbum 'The Smiths'" height="250px">
+
+                    <aside class="itemInfo">
+                        <div>
+                            <em><h5>The Smiths</h5></em>
+                            <p>The Smiths</p>
+                        </div>
+                        <div>
+                            <small>20 de fevereiro de 1984</small>
+                            <hr>
+                            <p>VINIL – Rock</p>
+                            <hr>
+                            <div>
+                                <button class="carouselBtn">COMPRAR</button>
+                            </div>
+                        </div>
+                    </aside>
+
+                </span>
+
+                <!-- item 3 -->
+                <span class="item">
+
+                    <img src="images/smiths.jpg" alt="capa do álbum 'The Smiths'" height="250px">
+
+                    <aside class="itemInfo">
+                        <div>
+                            <em><h5>The Smiths</h5></em>
+                            <p>The Smiths</p>
+                        </div>
+                        <div>
+                            <small>20 de fevereiro de 1984</small>
+                            <hr>
+                            <p>VINIL – Rock</p>
+                            <hr>
+                            <div>
+                                <button class="carouselBtn">COMPRAR</button>
+                            </div>
+                        </div>
+                    </aside>
+
+                </span>
+
+                <!-- item 4 -->
+                <span class="item">
+
+                    <img src="images/smiths.jpg" alt="capa do álbum 'The Smiths'" height="250px">
+
+                    <aside class="itemInfo">
+                        <div>
+                            <em><h5>The Smiths</h5></em>
+                            <p>The Smiths</p>
+                        </div>
+                        <div>
+                            <small>20 de fevereiro de 1984</small>
+                            <hr>
+                            <p>VINIL – Rock</p>
+                            <hr>
+                            <div>
+                                <button class="carouselBtn">COMPRAR</button>
+                            </div>
+                        </div>
+                    </aside>
+
+                </span>
+
+                <!-- item 5 -->
+                <span class="item">
+
+                    <img src="images/smiths.jpg" alt="capa do álbum 'The Smiths'" height="250px">
+
+                    <aside class="itemInfo">
+                        <div>
+                            <em><h5>The Smiths</h5></em>
+                            <p>The Smiths</p>
+                        </div>
+                        <div>
+                            <small>20 de fevereiro de 1984</small>
+                            <hr>
+                            <p>VINIL – Rock</p>
+                            <hr>
+                            <div>
+                                <button class="carouselBtn">COMPRAR</button>
+                            </div>
+                        </div>
+                    </aside>
+
+                </span>
+            </nav>
+
+        </section>
+
     </main>
+
 
     <script src="main.js"></script>
 </body>
