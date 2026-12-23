@@ -11,6 +11,13 @@
     font-family: 'Climate Crisis';
     src: url(fonts/ClimateCrisis-Regular-VariableFont_YEAR.ttf);
 }
+/* Bebas Neue */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@font-face {
+    font-family:'BebasNeue';
+    src: url(fonts/BebasNeue-Regular.ttf);
+}
+
 
 /* colors */
 :root {
@@ -127,10 +134,11 @@ header a:hover {
     max-height: 500px;
     float: right;
     overflow: hidden;
+    display: flex;
+    align-items: center;
 }
 #heroContainer img{
     width: 100%;
-    float: right;
 }
 #heroAside {
     padding-top: 50px;

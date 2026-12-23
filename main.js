@@ -1,16 +1,15 @@
 // arrow scroll JS
 
 const carousel = document.getElementById("carousel")
-const itemWidth = document.getElementById("item").clientWidth + 21
 
 const leftArrow = document.getElementById("leftArrow")
 const rightArrow = document.getElementById("rightArrow")
 
 function scrollToLeft(){
-    carousel.scrollBy(-itemWidth, 0)
+    carousel.scrollBy(-486, 0)
 }
 function scrollToRight(){
-    carousel.scrollBy(itemWidth, 0)
+    carousel.scrollBy(486, 0)
 }
 
 function updateArrows() { 
