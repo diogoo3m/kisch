@@ -223,3 +223,51 @@ header a:hover {
     overflow: visible;
 }
 
+/*Banner*/
+
+#container {
+    width: 100%;
+    margin-top: 60px;
+    position: relative;
+    overflow: hidden;
+    white-space: nowrap;
+}
+#container .bannerScroll {
+    background: var(--pink);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: fit-content;
+    animation: loop 30s linear infinite;
+}
+.fade {
+    width: 100%;
+    position: absolute;
+    background: linear-gradient(
+        90deg,
+        var(--pink),
+        transparent 30%,
+        transparent 90%,
+        var(--pink),
+    );
+    inset: 0;
+}
+@keyframes loop {
+    0% {transform: translateX(0%);}
+    100% {transform: translateX(-50%);}
+}
+.bannerText {
+    display: block;
+    align-items: center;
+    color: var(--black);
+    padding: 5px;
+    margin: 5px;
+    white-space: nowrap;
+} 
+
+.bannerText b {
+    color: var(--black);
+    text-decoration: underline overline dashed;
+    text-underline-offset: 0.25em;
+    font-weight: bolder;
+}
