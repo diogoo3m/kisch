@@ -14,18 +14,21 @@
 /* Bebas Neue */
 @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
 @font-face {
-    font-family:'BebasNeue';
+    font-family:'Bebas Neue';
     src: url(fonts/BebasNeue-Regular.ttf);
 }
 
 
-/* colors */
+
+
+/* colors ------------------------------------------------------------------------------------------------- colors */
+
 :root {
     --black: #0c0c0c;
     --dark-gray: #1a1a1a;
     --gray: #2c2c2c;
     --white: #f2f2f2;
-    --off-white: #d4d5dc;
+    --off-white: #c0c1c7;
     --dark-pink: #902a40;
     --pink: #ff7777;
     --pink-highlight: #ff8d8d;
@@ -42,13 +45,19 @@
     margin: 0px;
 }
 
-/* sections of the website */
+
+
+
+/* sections of the website ------------------------------------------------------------------------------------------------- sections of the website */
+
 body {
     background-color: var(--black);
 }
 
 header {
-    display: fixed;
+    position: fixed;
+    top: 0px;
+    z-index: 3;
     background-color: var(--black);
     width: 100%;
     padding: 5px 25px;
@@ -59,15 +68,19 @@ header {
     align-items: center;
 }
 
-nav {
+header nav {
     display: flex;
     flex-flow: row nowrap;
     align-items: center;
     gap: 15px;
 }
 
-/* text */
-* {
+
+
+
+/* text ------------------------------------------------------------------------------------------------- text */
+
+body {
     font-family: 'SUSE Mono', monospace;
     font-size: 16px;
     font-weight: 500;
@@ -89,7 +102,11 @@ h6 {font-size: 2.5em; letter-spacing: -1%;}
 p {font-size: 1em; text-align: justify; line-height: 1.5em;}
 small{font-size: 0.8em; text-align: justify; color: var(--off-white);}
 
-/* components */
+
+
+
+/* components ------------------------------------------------------------------------------------------------- components */
+
 header a {
     font-size: 1.2em;
     color: var(--pink);
@@ -102,7 +119,8 @@ header a:hover {
 }
 
 .mainBtn {
-    font-size: 1.2em;
+    font-family: 'SUSE Mono', monospace;
+    font-size: 1.5em;
     color: var(--white);
     background-color: var(--pink);
     border: none;
@@ -117,21 +135,92 @@ header a:hover {
     transform: translateY(-5px);
     box-shadow: 0px 5px 20px var(--dark-pink);
 }
+.secondaryBtn {
+    font-family: 'SUSE Mono', monospace;
+    font-size: 1.1em;
+    color: var(--white);
+    background-color: #0c0c0c00;
+    border: solid 1px var(--white);
+    width: fit-content;
+    height: fit-content;
+    padding: 7px 25px;
+    margin: 10px 0px;
+    transition: 0.2s;
+}
+.secondaryBtn:hover {
+    cursor: pointer;
+    background-color: var(--pink);
+    border: solid 1px var(--pink);
+    transform: translateY(-5px);
+    box-shadow: 0px 5px 20px var(--dark-pink);
+}
 
 #kisch {
     font-size: 2.5em;
     font-family: 'Climate Crisis';
 }
 
-/* Hero Section */
+
+
+
+/* Side Nav ------------------------------------------------------------------------------------------------- Side Nav */
+
+#sideNavOverlay {
+    position: fixed;
+    z-index: 5;
+    width: 0vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0);
+}
+#sideNav {
+    position: fixed;
+    z-index: 6;
+    top: 0px;
+    bottom: 0px;
+    background-color: var(--black);
+    width: 0px;
+    overflow: hidden;
+    display: flex;
+    flex-flow: column nowrap;
+    padding: 7px 0px 0px 15px;
+    transition: 0.5s;
+}
+#sideNav a{
+    font-family: 'Bebas Neue';
+    font-size: 3.5em; 
+    letter-spacing: -1%;
+    font-family: 'Bebas Neue';
+    color: var(--pink);
+    text-decoration: none;
+}
+#sideNav a:hover{
+    color: var(--pink-highlight);
+}
+#openBtn{
+    display: none;
+}
+@media screen and (max-width: 510px) {
+    #openBtn {
+        display: block;
+    }
+    #links {
+        display:none
+    }
+}
+
+
+
+
+/* Hero Section ------------------------------------------------------------------------------------------------- Hero Section */
 
 #hero {
     position: relative;
     overflow: hidden;
+    margin-top: 63.5px;
 }
 #heroContainer {
     width: 70vw;
-    max-height: 500px;
+    max-height: 620px;
     float: right;
     overflow: hidden;
     display: flex;
@@ -141,7 +230,7 @@ header a:hover {
     width: 100%;
 }
 #heroAside {
-    padding-top: 50px;
+    padding-top: 70px;
     height: 100%;
     position: absolute;
     padding-left: 30px;
@@ -150,7 +239,7 @@ header a:hover {
     justify-content: center;
     gap: 40px;
 }
-#heroText h1, h2 {
+#heroText h1 {
     line-height: 0.95em;
     background-color: var(--black);
     display: inline;
@@ -161,23 +250,87 @@ header a:hover {
     text-align: left;
 }
 
-/* Carousel */
+/* Header Responsivo ------------------------------------------------ */ 
+
+#hero h2 {
+    display: none;
+}
+@media screen and (max-width: 970px) {
+    #heroContainer {
+        width: 100%;
+        max-height: 720px;
+    }
+    #heroContainer img {
+        min-width: 970px;
+        width: auto;
+        height: 100%;
+    }
+    #heroAside {
+        padding-top: 20px;
+        padding-right: 30px;
+    }
+    #hero h1 {
+        display:none;
+    }
+    #hero h2 {
+        text-align: center;
+        display: block;
+        line-height: 1.1em;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    #hero h2 span {
+        background-color: var(--black);
+    }
+    #heroText p {
+        margin: 20px auto 0px auto;
+        width: 60%;
+        text-align: center;
+        background-color: var(--black);
+    }
+    .mainBtn {
+        width: fit-content;
+        padding: 7px 25px;
+        margin: 10px 0px;
+        transition: 0.2s;
+        margin: 0px auto;
+    }
+}
+@media screen and (max-width: 450px) {
+    #hero h2 {
+        font-size: 4em;
+    }
+    #heroContainer {
+        width: 100%;
+    }
+    #heroAside{
+        padding-top: 0px;
+    }
+}
+
+
+
+
+/* Carousel ------------------------------------------------------------------------------------------------- Carousel */
 
 #carouselSection {
     position: relative;
     padding: 60px 30px 0px 30px
 }
-.item{
-    display: flex;
-    flex-flow: row nowrap;
-
-    gap: 15px;
-}
-.itemInfo{
+#destaque {
     display:flex;
-    flex-flow: column nowrap;
+    flex-flow: row nowrap;
     justify-content: space-between;
-    width: 200px;
+    align-items: center;
+}
+@media screen and (max-width: 480px) {
+    #destaque {
+        flex-flow: column nowrap;
+    }
+    #destaque h3 {
+        text-align: center;
+        line-height: 0.9em;
+    }
 }
 #carousel{
 
@@ -191,14 +344,37 @@ header a:hover {
     overflow-x: scroll;
     scrollbar-width: none;
 }
+#carousel h5 {
+    line-height: 0.8em;
+}
+#carousel hr {
+    margin: 3px 0px 3px 0px;
+}
+#carousel s {
+    font-size: 0.7em;
+    color: var(--off-white);
+}
+.item{
+    display: flex;
+    flex-flow: row nowrap;
+
+    gap: 15px;
+}
+.itemInfo{
+    display:flex;
+    flex-flow: column nowrap;
+    justify-content: space-between;
+    width: 250px;
+}
 .carouselBtn {
+    font-family: 'SUSE Mono', monospace;
     font-size: 1em;
     color: var(--white);
     background-color: #0c0c0c00;
     border: solid 1px var(--white);
     width: 100%;
     padding: 7px 25px;
-    margin: 10px 0px;
+    margin: 0px 0px;
     transition: 0.2s;
 }
 .carouselBtn:hover{
@@ -208,10 +384,8 @@ header a:hover {
     transform: translateY(-5px);
     box-shadow: 0px 5px 20px var(--dark-pink);
 }
-#carousel h5 {
-    line-height: 0.8em;
-}
-/* Carousel arrows */ 
+
+/* Carousel arrows ------------------------------------------------ */ 
 .arrowBtn {
     width: 30px;
 }
@@ -231,11 +405,14 @@ header a:hover {
     overflow: visible;
 }
 
-/*Banner*/
+
+
+
+/* Banner ------------------------------------------------------------------------------------------------- Banner */
 
 #container {
     width: 100%;
-    margin-top: 60px;
+    margin-top: 30px;
     position: relative;
     overflow: hidden;
     white-space: nowrap;

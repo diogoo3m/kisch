@@ -6,10 +6,10 @@ const leftArrow = document.getElementById("leftArrow")
 const rightArrow = document.getElementById("rightArrow")
 
 function scrollToLeft(){
-    carousel.scrollBy(-486, 0)
+    carousel.scrollBy(-536, 0)
 }
 function scrollToRight(){
-    carousel.scrollBy(486, 0)
+    carousel.scrollBy(536, 0)
 }
 
 function updateArrows() { 

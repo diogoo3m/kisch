@@ -6,22 +6,36 @@
     <meta name="author" content="Diogo Moita e Dariya Kryvoshey">
     <meta name="description" content="Kisch é uma loja de música, vendendo todos os tipos de produtos, desde CDs a Vinis.">
     <meta name="keywords" content="musica, music, vinil, vinyl, CD, store, online, event">
-    <title>Kisch</title>
+    <title>KISCH</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/KischFavicon.ico">
 </head>
 <body>
     <!--Header + navbar of the website-->
     <header>
-
+        <a href="javascript:void(0)" id="openBtn" onclick="openNav()"><img src="images/hamburger.svg" height="35px" alt=""></a>
         <a id="kisch" href="index.html">КИШ</a>
         <nav>
-            <a href="kijam.html">KИJAM</a>
-            <a href="loja.html">LOJA</a>
-            <a href="contacto.html">CONTACTO</a>
+            <section id="links">
+                <a href="kijam.html">KИJAM</a>
+                <a href="loja.html">LOJA</a>
+                <a href="contacto.html">CONTACTO</a>
+            </section>
             <a onclick="openCart()"><img src="images/shopping-cart.svg" height="35px" alt="Shopping Cart Icon"></a>
         </nav>
 
     </header>
+
+    <aside id="sideNavOverlay">
+        <section id="sideNav">
+            <a href="javascript:void(0)" id="closeBtn" onclick="closeNav()"><img src="images/close.svg" height="35px" alt=""></a>
+            <div>
+                <a href="kijam.html">KИJAM</a>
+                <a href="loja.html">LOJA</a>
+                <a href="contacto.html">CONTACTO</a>
+            </div>
+        </section>
+    </aside>
 
     <!--Main body-->
 
@@ -38,6 +52,7 @@
                 <section id="heroText">
                     <h1>O NOVO EVENTO QUE REÚNE TODA</h1><br>
                     <h1>A TUA MÚSICA FAVORITA</h1>
+                    <h2><span>O NOVO EVENTO QUE REÚNE TODA A TUA MÚSICA FAVORITA</span></h2>
                     <p>Descobre mais sobre o KИJAM, incluindo vendedores, música e muito mais do que podes esperar!</p>
                 </section>
                 <button class="mainBtn">JUNTA-TE</button>
@@ -46,29 +61,33 @@
         </section>
 
         <!-- Banner -->
-         <div id='container'> 
-            <div class="bannerScroll">
-                <div class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</div>
-                <div class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</div>
-                <div class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</div>
-                <div class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</div>
-                <div class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</div>
-                <div class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</div>
-                <div class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</div>
-                <div class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</div>
-                <div class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</div>
-                <div class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</div>
-                <div class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</div>
-                <div class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</div>
-                <div class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</div>
-            </div>
-            <div class=></div>
-         </div>
+         <section id='container'> 
+            <span class="bannerScroll">
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+            </span>
+            <span class=></span>
+        </section>
 
         <!-- Carousel -->
         <section id="carouselSection">
+           
+            <section id="destaque">
+                <h3>Em Destaque</h3>
+                <button class="secondaryBtn" onclick="location.href = 'loja.html'">VER MAIS ></button>
+            </section>
 
-            <h3>Em Destaque</h3>
 
             <input class="arrowBtn" id="leftArrow" type="image" src="images/arrow.svg" onclick="scrollToLeft()"/>
             <input class="arrowBtn" id="rightArrow" type="image" src="images/arrow.svg" onclick="scrollToRight()"/>
@@ -90,6 +109,7 @@
                             <hr>
                             <p>VINIL – Rock</p>
                             <hr>
+                            <h6>26,99€</h6>
                             <div>
                                 <button class="carouselBtn">COMPRAR</button>
                             </div>
@@ -101,18 +121,20 @@
                 <!-- item 2 -->
                 <span class="item">
 
-                    <img src="images/smiths.jpg" alt="capa do álbum 'The Smiths'" height="250px">
+                    <img src="images/Ultrakill.jpg" alt="capa do álbum 'Ultrakill: Infinite Hyperdeath'" height="250px">
 
                     <aside class="itemInfo">
                         <div>
-                            <em><h5>The Smiths</h5></em>
-                            <p>The Smiths</p>
+                            <em><h5>ULTRAKILL</h5></em>
+                            <p style="color: var(--pink)"><b>INFINITE HYPERDEATH</b></p>
+                            <p>Heaven Pierce Her</p>
                         </div>
                         <div>
-                            <small>20 de fevereiro de 1984</small>
+                            <small>11 de setembro de 2020</small>
                             <hr>
-                            <p>VINIL – Rock</p>
+                            <p>VINIL – Rock Experimental</p>
                             <hr>
+                            <h6><s>26,99€</s>19,99€</h6>
                             <div>
                                 <button class="carouselBtn">COMPRAR</button>
                             </div>
@@ -124,18 +146,19 @@
                 <!-- item 3 -->
                 <span class="item">
 
-                    <img src="images/smiths.jpg" alt="capa do álbum 'The Smiths'" height="250px">
+                    <img src="images/Lamp2.jpg" alt="capa do álbum 'Tokyo Utopia Tsushin'" height="250px">
 
                     <aside class="itemInfo">
                         <div>
-                            <em><h5>The Smiths</h5></em>
-                            <p>The Smiths</p>
+                            <em><h5>TOKYO UTOPIA TSUSHIN</h5></em>
+                            <p>Lamp</p>
                         </div>
                         <div>
-                            <small>20 de fevereiro de 1984</small>
+                            <small>9 de fevereiro de 2010</small>
                             <hr>
-                            <p>VINIL – Rock</p>
+                            <p>VINIL – Pop</p>
                             <hr>
+                            <h6>26,99€</h6>
                             <div>
                                 <button class="carouselBtn">COMPRAR</button>
                             </div>
@@ -147,18 +170,19 @@
                 <!-- item 4 -->
                 <span class="item">
 
-                    <img src="images/smiths.jpg" alt="capa do álbum 'The Smiths'" height="250px">
+                    <img src="images/OncleJazz.jpg" alt="capa do álbum 'Oncle Jazz'" height="250px">
 
                     <aside class="itemInfo">
                         <div>
-                            <em><h5>The Smiths</h5></em>
-                            <p>The Smiths</p>
+                            <em><h5>ONCLE JAZZ</h5></em>
+                            <p>Men I trust</p>
                         </div>
                         <div>
-                            <small>20 de fevereiro de 1984</small>
+                            <small>13 de setembro de 2019</small>
                             <hr>
-                            <p>VINIL – Rock</p>
+                            <p>VINIL – Jazz</p>
                             <hr>
+                            <h6>26,99€</h6>
                             <div>
                                 <button class="carouselBtn">COMPRAR</button>
                             </div>
@@ -170,18 +194,43 @@
                 <!-- item 5 -->
                 <span class="item">
 
-                    <img src="images/smiths.jpg" alt="capa do álbum 'The Smiths'" height="250px">
+                    <img src="images/RadioHead.jpg" alt="capa do álbum 'OK Computer'" height="250px">
 
                     <aside class="itemInfo">
                         <div>
-                            <em><h5>The Smiths</h5></em>
-                            <p>The Smiths</p>
+                            <em><h5>OK COMPUTER</h5></em>
+                            <p>Radiohead</p>
                         </div>
                         <div>
-                            <small>20 de fevereiro de 1984</small>
+                            <small>21 de maio de 1997</small>
                             <hr>
-                            <p>VINIL – Rock</p>
+                            <p>VINIL – Rock Alternativo</p>
                             <hr>
+                            <h6>26,99€</h6>
+                            <div>
+                                <button class="carouselBtn">COMPRAR</button>
+                            </div>
+                        </div>
+                    </aside>
+
+                </span>
+
+                <!-- item 6 -->
+                <span class="item">
+
+                    <img src="images/Lamp.jpg" alt="capa do álbum 'Lamp Phantasma'" height="250px">
+
+                    <aside class="itemInfo">
+                        <div>
+                            <em><h5>Lamp Phantasma</h5></em>
+                            <p>Lamp</p>
+                        </div>
+                        <div>
+                            <small>3 de dezembro de 2008</small>
+                            <hr>
+                            <p>VINIL – Jazz Pop</p>
+                            <hr>
+                            <h6>26,99€</h6>
                             <div>
                                 <button class="carouselBtn">COMPRAR</button>
                             </div>
@@ -195,7 +244,7 @@
 
     </main>
 
-
-    <script src="main.js"></script>
+    <script src="sideNav.js"></script>
+    <script src="carousel.js"></script>
 </body>
 </html>

@@ -8,21 +8,35 @@
     <meta name="keywords" content="musica, music, vinil, vinyl, CD, store, online, event">
     <title>Kisch</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/KischFavicon.ico">
 </head>
 <body>
     <!--Header + navbar of the website-->
     <header>
-
+        <a href="javascript:void(0)" id="openBtn" onclick="openNav()"><img src="images/hamburger.svg" height="35px" alt=""></a>
         <a id="kisch" href="index.html">КИШ</a>
         <nav>
-            <a href="kijam.html">KИJAM</a>
-            <a href="loja.html">LOJA</a>
-            <a href="contacto.html">CONTACTO</a>
+            <section id="links">
+                <a href="kijam.html">KИJAM</a>
+                <a href="loja.html">LOJA</a>
+                <a href="contacto.html">CONTACTO</a>
+            </section>
             <a onclick="openCart()"><img src="images/shopping-cart.svg" height="35px" alt="Shopping Cart Icon"></a>
         </nav>
 
     </header>
 
-     <script src="main.js"></script>
+    <aside id="sideNavOverlay">
+        <section id="sideNav">
+            <a href="javascript:void(0)" id="closeBtn" onclick="closeNav()"><img src="images/close.svg" height="35px" alt=""></a>
+            <div>
+                <a href="kijam.html">KИJAM</a>
+                <a href="loja.html">LOJA</a>
+                <a href="contacto.html">CONTACTO</a>
+            </div>
+        </section>
+    </aside>
+
+    <script src="sideNav.js"></script>
 </body>
 </html>
