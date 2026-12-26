@@ -37,6 +37,52 @@
         </section>
     </aside>
 
-    <script src="sideNav.js"></script>
+    <!-- Footer -->
+
+    <footer>
+        
+        <section id="footerGrid">
+
+            <span id="newsletterSpan">
+                <h3>Mantém-te atualizado</h3>
+                <form id="newsletterForm" onsubmit="return false">
+                    <input type="text" id="newsletter" placeholder="O teu e-mail">
+                    <input type="submit" id="newsletterSubmit" value="SUBMETER" onclick="validateNewsletter()">
+                </form> 
+                <small id="validation"></small>
+                <span id="logoLinks">
+                    <a href="youtube.com"><img src="images/youtube.svg" alt="youtube" width="45px"></a>
+                    <a href="twitter.com"><img src="images/twitter.svg" alt="twitter" width="47px"></a>
+                    <a href="instagram.com"><img src="images/instagram.svg" alt="instagram" width="40px"></a>
+                    <a href="tiktok.com"><img src="images/tiktok.svg" alt="tiktok" width="35px"></a>
+                    <a href="facebook.com"><img src="images/facebook.svg" alt="facebook" width="40px"></a>
+                    <a href="linkedin.com"><img src="images/linkedin.svg" alt="linkedin" width="35px"></a>
+                </span>
+            </span>
+            <nav id="quickLinks" class="footerLinks">
+                <p><b>Páginas</b></p>
+                <a href="kijam.html">KИJAM</a>
+                <a href="loja.html">LOJA</a>
+                <a href="contacto.html">CONTACTO</a>
+            </nav>
+            <nav id="company" class="footerLinks">
+                <p><b>КИШ</b></p>
+                <a href="">Sobre Nós</a>
+                <a href="">Blog</a>
+                <a href="">Trabalhar Connosco</a>
+                <a href="">Termos de Serviço</a>
+            </nav>
+            <nav id="outros" class="footerLinks">
+                <p><b>Outros</b></p>
+                <a href="">404</a>
+                <a href="">Reportar Problemas</a>
+                <a href="">Licença</a>
+            </nav>
+            
+        </section>
+
+    </footer>
+
+    <script src="main.js"></script>
 </body>
 </html>

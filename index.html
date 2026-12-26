@@ -83,14 +83,14 @@
         <!-- Carousel -->
         <section id="carouselSection">
            
-            <section id="destaque">
+            <section class="upperBar">
                 <h3>Em Destaque</h3>
                 <button class="secondaryBtn" onclick="location.href = 'loja.html'">VER MAIS ></button>
             </section>
 
 
-            <input class="arrowBtn" id="leftArrow" type="image" src="images/arrow.svg" onclick="scrollToLeft()"/>
-            <input class="arrowBtn" id="rightArrow" type="image" src="images/arrow.svg" onclick="scrollToRight()"/>
+            <input class="arrowBtn" id="leftArrow" type="image" src="images/arrow.svg" onclick="scrollToLeft()" alt="navegar carrossel para a esquerda">
+            <input class="arrowBtn" id="rightArrow" type="image" src="images/arrow.svg" onclick="scrollToRight()" alt="navegar carrossel para a direita"/>
 
             <nav id="carousel">
 
@@ -111,7 +111,7 @@
                             <hr>
                             <h6>26,99€</h6>
                             <div>
-                                <button class="carouselBtn">COMPRAR</button>
+                                <button class="componentBtn">COMPRAR</button>
                             </div>
                         </div>
                     </aside>
@@ -136,7 +136,7 @@
                             <hr>
                             <h6><s>26,99€</s>19,99€</h6>
                             <div>
-                                <button class="carouselBtn">COMPRAR</button>
+                                <button class="componentBtn">COMPRAR</button>
                             </div>
                         </div>
                     </aside>
@@ -160,7 +160,7 @@
                             <hr>
                             <h6>26,99€</h6>
                             <div>
-                                <button class="carouselBtn">COMPRAR</button>
+                                <button class="componentBtn">COMPRAR</button>
                             </div>
                         </div>
                     </aside>
@@ -184,7 +184,7 @@
                             <hr>
                             <h6>26,99€</h6>
                             <div>
-                                <button class="carouselBtn">COMPRAR</button>
+                                <button class="componentBtn">COMPRAR</button>
                             </div>
                         </div>
                     </aside>
@@ -208,7 +208,7 @@
                             <hr>
                             <h6>26,99€</h6>
                             <div>
-                                <button class="carouselBtn">COMPRAR</button>
+                                <button class="componentBtn">COMPRAR</button>
                             </div>
                         </div>
                     </aside>
@@ -232,7 +232,7 @@
                             <hr>
                             <h6>26,99€</h6>
                             <div>
-                                <button class="carouselBtn">COMPRAR</button>
+                                <button class="componentBtn">COMPRAR</button>
                             </div>
                         </div>
                     </aside>
@@ -242,9 +242,115 @@
 
         </section>
 
+        <!-- About section -->
+
+        <article id="about">
+
+
+            <span class="aboutContent">
+                <div class="logo">КИШ</div>
+                <p class="aboutText">A КИШ (pronunciada QUICHE) nasceu do sonho de tornar acessível todos os tipo de música aos nossos clientes, desde o Pop que passa em todos os rádios, a música verdadeiramente escondida. A nossa plataforma não permite apenas a venda de Vinis, CDs e cassetes, mas também crescemos o suficiente para conseguir criar o nosso próprio evento através do KИJAM. Encontra toda a nossa mercadoria, tal como falar com vendedores independentes e ouvir música nunca antes ouvida que pode tornar-se a tua música preferida do ano. Para descobrir mais vê a página sobre nós.</p>
+                <button class="mainBtn">DESCOBRE MAIS</button>
+            </span>
+    
+
+            <span class="textureContainer">
+                <img src="images/Texture.webp">
+            </span>
+
+        </article>
+
+        <!-- Old events -->
+
+        <article id="events">
+
+            <section class="upperBar margin">
+                <h3>Eventos</h3>
+                <button class="secondaryBtn">VER MAIS ></button>
+            </section>
+
+            <nav id="eventGrid">
+                <span id="twentyFive">
+                    <div class="eventInfo">
+                        <h2>KИJAM 2025</h2>
+                        <button class="secondaryBtn">DESCOBRE MAIS ></button>
+                    </div>
+                    <img src="images/kijam2025.jpg">
+                </span>
+                <span id="twentyFour">
+                    <div class="eventInfo">
+                        <h2>KИJAM 2024</h2>
+                        <button class="secondaryBtn">DESCOBRE MAIS ></button>
+                    </div>
+                    <img src="images/kijam2023.jpg">
+                </span>
+                <span id="twentyThree">
+                    <div class="eventInfo">
+                        <h2>KИJAM 2023</h2>
+                        <button class="secondaryBtn">DESCOBRE MAIS ></button>
+                    </div>
+                    <img src="images/kijam2023.jpg">
+                </span>
+                <span id="twentyTwo">
+                    <div class="eventInfo">
+                        <h2>KИJAM 2022</h2>
+                        <button class="secondaryBtn">DESCOBRE MAIS ></button>
+                    </div>
+                    <img src="images/kijam2025.jpg">
+                </span>
+            </nav>
+
+        </article>
+
     </main>
 
-    <script src="sideNav.js"></script>
+    <!-- Footer -->
+
+    <footer>
+        
+        <section id="footerGrid">
+
+            <span id="newsletterSpan">
+                <h3>Mantém-te atualizado</h3>
+                <form id="newsletterForm" onsubmit="return false">
+                    <input type="text" id="newsletter" placeholder="O teu e-mail">
+                    <input type="submit" id="newsletterSubmit" value="SUBMETER" onclick="validateNewsletter()">
+                </form> 
+                <small id="validation"></small>
+                <span id="logoLinks">
+                    <a href="youtube.com"><img src="images/youtube.svg" alt="youtube" width="45px"></a>
+                    <a href="twitter.com"><img src="images/twitter.svg" alt="twitter" width="47px"></a>
+                    <a href="instagram.com"><img src="images/instagram.svg" alt="instagram" width="40px"></a>
+                    <a href="tiktok.com"><img src="images/tiktok.svg" alt="tiktok" width="35px"></a>
+                    <a href="facebook.com"><img src="images/facebook.svg" alt="facebook" width="40px"></a>
+                    <a href="linkedin.com"><img src="images/linkedin.svg" alt="linkedin" width="35px"></a>
+                </span>
+            </span>
+            <nav id="quickLinks" class="footerLinks">
+                <p><b>Páginas</b></p>
+                <a href="kijam.html">KИJAM</a>
+                <a href="loja.html">LOJA</a>
+                <a href="contacto.html">CONTACTO</a>
+            </nav>
+            <nav id="company" class="footerLinks">
+                <p><b>КИШ</b></p>
+                <a href="">Sobre Nós</a>
+                <a href="">Blog</a>
+                <a href="">Trabalhar Connosco</a>
+                <a href="">Termos de Serviço</a>
+            </nav>
+            <nav id="outros" class="footerLinks">
+                <p><b>Outros</b></p>
+                <a href="">404</a>
+                <a href="">Reportar Problemas</a>
+                <a href="">Licença</a>
+            </nav>
+            
+        </section>
+
+    </footer>
+
+    <script src="main.js"></script>
     <script src="carousel.js"></script>
 </body>
 </html>
