@@ -54,9 +54,15 @@
         </article>
 
 
-    <!-- Form --> 
-<p style="text-align: center;">Preencha o seguinte formulário abaixo:</p>
-    <br>
+    <!-- Form and FAQs --> 
+
+    <div class="parent">
+        
+        <!-- Form -->
+
+        <p style="margin-top: 50px;text-align: center;">Preencha o seguinte formulário abaixo:</p>
+        <br>
+
 <section class="contactContainer">
 <form onsubmit="return false">
    <label for="fname">Nome</label><br>
@@ -82,9 +88,35 @@
     <small id="validationMessage"></small>
 </form> 
 
-
-
 </section>
+
+
+    <!-- Faqs -->
+
+    <main class="wrap">
+  <h3>FAQs</h3>
+  <div class="faq">
+    <details>
+      <summary>What is a domain name?</summary>
+      <p>It is the address people type to reach your website, such as example.co.uk.</p>
+    </details>
+    <details>
+      <summary>Do I need a separate email service?</summary>
+      <p>Not always. Many hosting plans include mailboxes on your own domain.</p>
+    </details>
+    <details>
+      <summary>Can I move an existing site?</summary>
+      <p>Yes. You copy the files and database across, then point the domain at the new server.</p>
+    </details>
+    <details>
+      <summary>What is an SSL certificate?</summary>
+      <p>It encrypts traffic between visitors and your site, and shows the padlock in the browser.</p>
+    </details>
+  </div>
+</main>
+
+</div>
+
 
     <!-- Footer -->
 
@@ -133,5 +165,6 @@
     </footer>
 
     <script src="main.js"></script>
+    <script src="contact.js"></script>
 </body>
 </html>
