@@ -37,6 +37,55 @@
         </section>
     </aside>
 
+    <!-- Form Introduction --> 
+
+    <article id="about">
+
+
+            <span class="aboutContent">
+                <h3>CONTACTO</h3>
+                <p class="aboutText">Procuramos melhorar a vossa experiência como cliente, para trazer eventos e produtos de qualidade. Se tiver alguma dúvida ou feedback, não hesite em entrar em contacto conosco!</p>
+            </span>
+    
+            <span class="textureContainer">
+                <img src="images/Texture.webp">
+            </span>
+
+        </article>
+
+
+    <!-- Form --> 
+<p style="text-align: center;">Preencha o seguinte formulário abaixo:</p>
+    <br>
+<section class="contactContainer">
+<form onsubmit="return false">
+   <label for="fname">Nome</label><br>
+    <input type="text" id="fname" name="nome" placeholder="O teu nome"><br>
+    <small id="validationName"></small>
+
+    <label for="lname">Apelido</label><br>
+    <input type="text" id="lname" name="apelido" placeholder="O teu apelido"><br>
+    <small id="validationLastName"></small>
+
+    <label for="email">E-mail</label><br>
+    <input type="email" id="email" name="email" placeholder="O teu e-mail"><br>
+    <small id="validationEmail"></small>
+
+    <label for="phone">Telemóvel</label><br>
+    <input type="text" id="phone" name="numero" placeholder="O teu número de telemóvel"><br>
+    <small id="validationPhone"></small>
+
+    <label>Informação adicional</label><br>
+    <textarea id="message"rows="2" placeholder="Escreva aqui notas importantes que necessite de mencionar..."></textarea><br>
+
+    <input type="submit" id="formButton" value="SUBMETER" onclick="validateAll()">
+    <small id="validationMessage"></small>
+</form> 
+
+
+
+</section>
+
     <!-- Footer -->
 
     <footer>

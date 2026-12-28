@@ -464,18 +464,7 @@ header a:hover {
     width: fit-content;
     animation: loop 30s linear infinite;
 }
-.fade {
-    width: 100%;
-    position: absolute;
-    background: linear-gradient(
-        90deg,
-        var(--pink),
-        transparent 30%,
-        transparent 90%,
-        var(--pink),
-    );
-    inset: 0;
-}
+
 @keyframes loop {
     0% {transform: translateX(0%);}
     100% {transform: translateX(-46%);}
@@ -790,4 +779,56 @@ header a:hover {
 }
 #deny {
     color: var(--deny);
+}
+
+/* Contacto ------------------------------------------------------------------------------------------------- Contacto */
+
+.contactContainer {
+    margin: 25px 25px;
+    display: block;
+    gap: 7px;
+    justify-content: center;
+}
+
+form {
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 2px;
+
+}
+
+label {
+    align-self: center;
+}
+input, textarea {
+    background-color: var(--black);
+    color: var(--white);
+    border: solid 1px var(--white);
+    width: 380px;
+    padding: 7px;
+    font-family: 'SUSE Mono', monospace;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: -2%;
+    color: var(--white);
+   align-self: center;
+
+}
+
+#formButton {
+    background-color: var(--pink);
+    border: 0px;
+    padding: 7px 20px;
+    font-family: 'SUSE Mono', monospace;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: -2%;
+    color: var(--white);
+    align-self: center;
+}
+
+#validationName, #validationLastName, #validationEmail, #validationPhone #deny, #validationMessage {
+    display:flex;
+    justify-content: center;
+    margin: 10px;
 }
