@@ -59,33 +59,49 @@
     <div class="parent">
         
         <!-- Form -->
+<section class="contactContainer">
 
-        <p style="margin-top: 50px;text-align: center;">Preencha o seguinte formulário abaixo:</p>
+     <p style="margin: 15px 0px;">Preencha o seguinte formulário abaixo:</p>
         <br>
 
-<section class="contactContainer">
 <form onsubmit="return false">
-   <label for="fname">Nome</label><br>
+
+    <div class="labelInput">
+   <div>
+    <label for="fname">Nome</label><br>
     <input type="text" id="fname" name="nome" placeholder="O teu nome"><br>
     <small id="validationName"></small>
+   </div> 
 
+   <div>
     <label for="lname">Apelido</label><br>
     <input type="text" id="lname" name="apelido" placeholder="O teu apelido"><br>
     <small id="validationLastName"></small>
+   </div>
 
+   <div>
     <label for="email">E-mail</label><br>
     <input type="email" id="email" name="email" placeholder="O teu e-mail"><br>
     <small id="validationEmail"></small>
+   </div>
 
+   <div>
     <label for="phone">Telemóvel</label><br>
     <input type="text" id="phone" name="numero" placeholder="O teu número de telemóvel"><br>
     <small id="validationPhone"></small>
-
-    <label>Informação adicional</label><br>
+   </div>
+   <div>
+     <label>Informação adicional</label><br>
     <textarea id="message"rows="2" placeholder="Escreva aqui notas importantes que necessite de mencionar..."></textarea><br>
+   </div>
 
-    <input type="submit" id="formButton" value="SUBMETER" onclick="validateAll()">
+   <div>
+     <input type="submit" id="formButton" value="SUBMETER" onclick="validateAll()">
     <small id="validationMessage"></small>
+   </div>
+   
+    </div>
+   
 </form> 
 
 </section>
@@ -97,20 +113,20 @@
   <h3>FAQs</h3>
   <div class="faq">
     <details>
-      <summary>What is a domain name?</summary>
-      <p>It is the address people type to reach your website, such as example.co.uk.</p>
+      <summary>A КИШ tem espaço físico?</summary>
+      <p>Esta label por mais local e pequena que seja, tem espaço físico, sim! Localizado na rua da Peneda 63,4050-476 Porto, é o spot onde acontecem os eventos! Além disso, temos disponível alguns produtos físicos lá. Venha-nos visitar! </p>
     </details>
     <details>
-      <summary>Do I need a separate email service?</summary>
-      <p>Not always. Many hosting plans include mailboxes on your own domain.</p>
+      <summary>Devoluções e Garantia</summary>
+      <p>Se o produto apresentar problemas nos primeiros 30 dias após a entrega, pode exigir imediatamente a substituição ou o reembolso. Cada produto tem como garantia 3 anos, onde fornecemos descontos caso haja algum problema. </p>
     </details>
     <details>
-      <summary>Can I move an existing site?</summary>
-      <p>Yes. You copy the files and database across, then point the domain at the new server.</p>
+      <summary>Como participar como vendedor ou staff no evento?</summary>
+      <p>Contacte-nos preenchendo o formulário na página de Contacto e responderemos o mais rápido possível.</p>
     </details>
     <details>
-      <summary>What is an SSL certificate?</summary>
-      <p>It encrypts traffic between visitors and your site, and shows the padlock in the browser.</p>
+      <summary>Envio e Portes</summary>
+      <p>Para já, apenas enviamos os produtos dentro da Europa, significando que pagará portes entre 5€-10€. Exceto aqui em Portugal, que não pagará portes.</p>
     </details>
   </div>
 </main>
