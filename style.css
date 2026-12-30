@@ -787,19 +787,17 @@ header a:hover {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     grid-template-rows: repeat(1, 1fr);
-    width: calc(100% - 60px);
-    max-width: 1100px;
-    margin: 50px auto;
-    align-items: center;
-
+    
+    
+    
 }
 
 .contactContainer {
-    width:100%;
-    margin: 25px 25px;
-    display: flex;
-    flex-flow: column nowrap;
-    justify-content: center;
+    width: 480px; 
+    margin: 3rem auto; 
+    padding: 0 1rem;
+    
+    
 }
 
 
@@ -907,16 +905,14 @@ details p {
 
 @media screen and (max-width: 1070px) {
     .parent {
-        display: grid;
-        grid-template-columns: 1fr;
-        grid-template-rows: auto auto;
-        gap: 40px;
-        margin: 30px 20px;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+
     }
 
 
     .contactContainer {
-    margin: 25px 25px;
     display: flex;
     flex-flow: column nowrap;
     align-items: center;
