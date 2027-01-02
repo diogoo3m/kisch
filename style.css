@@ -14,18 +14,21 @@
 /* Bebas Neue */
 @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
 @font-face {
-    font-family:'BebasNeue';
+    font-family:'Bebas Neue';
     src: url(fonts/BebasNeue-Regular.ttf);
 }
 
 
-/* colors */
+
+
+/* colors ------------------------------------------------------------------------------------------------- colors */
+
 :root {
     --black: #0c0c0c;
-    --dark-gray: #1a1a1a;
+    --dark-gray: #121212;
     --gray: #2c2c2c;
     --white: #f2f2f2;
-    --off-white: #d4d5dc;
+    --off-white: #c0c1c7;
     --dark-pink: #902a40;
     --pink: #ff7777;
     --pink-highlight: #ff8d8d;
@@ -42,13 +45,19 @@
     margin: 0px;
 }
 
-/* sections of the website */
+
+
+
+/* sections of the website ------------------------------------------------------------------------------------------------- sections of the website */
+
 body {
     background-color: var(--black);
 }
 
 header {
-    display: fixed;
+    position: fixed;
+    top: 0px;
+    z-index: 3;
     background-color: var(--black);
     width: 100%;
     padding: 5px 25px;
@@ -59,15 +68,103 @@ header {
     align-items: center;
 }
 
-nav {
+header nav {
     display: flex;
     flex-flow: row nowrap;
     align-items: center;
     gap: 15px;
 }
 
-/* text */
-* {
+footer {
+    background-color: var(--dark-gray);
+    padding: 80px 30px 60px 30px;
+}
+
+#footerGrid {
+    display: grid;
+    grid-template-columns: 1fr 80px 180px 170px;
+    gap: 50px;
+}
+footer h3{
+    line-height: 0.9em;
+}
+#newsletterSpan {
+    width: 100%;
+}
+.footerLinks {
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 10px;
+}
+.footerLinks a{
+    text-decoration: none;
+    color: var(--off-white);
+    transition: 0.2s;
+    text-align: left;
+}
+.footerLinks a:hover {
+    color: var(--pink);
+}
+
+#logoLinks {
+    margin-top: 40px;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px
+}
+#logoLinks img {
+    transition: 0.2s;
+}
+#logoLinks img:hover {
+    transform: scale(120%);
+}
+@media screen and (max-width: 1150px) {
+    footer {
+        display: flex;
+        justify-content: center;
+    }
+    #footerGrid {
+        display: grid;
+        grid-template-columns: 80px 180px 170px;
+        grid-template-rows: repeat(2, 1fr);
+        gap: 50px;
+        width: fit-content;
+    }
+    #newsletterSpan {
+        grid-column: span 3 / span 3;
+        display: flex;
+        flex-flow: column nowrap;
+        align-items: center;
+    }
+    .footerLinks {
+        grid-row-start: 2;
+    }
+}
+@media screen and (max-width:570px) {
+    #footerGrid {
+        width: 100%;
+        display: flex;
+        flex-flow: column nowrap;
+        align-items: center;
+    }
+    .footerLinks p, .footerLinks a, #newsletterSpan h3 {
+        text-align: center;
+    }
+    #newsletterSpan {
+        display: block;
+    }
+    #logoLinks {
+        justify-content: center;
+    }
+}
+
+
+
+/* text ------------------------------------------------------------------------------------------------- text */
+
+body {
     font-family: 'SUSE Mono', monospace;
     font-size: 16px;
     font-weight: 500;
@@ -89,7 +186,16 @@ h6 {font-size: 2.5em; letter-spacing: -1%;}
 p {font-size: 1em; text-align: justify; line-height: 1.5em;}
 small{font-size: 0.8em; text-align: justify; color: var(--off-white);}
 
-/* components */
+
+
+
+/* components ------------------------------------------------------------------------------------------------- components */
+
+.margin {
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
 header a {
     font-size: 1.2em;
     color: var(--pink);
@@ -101,8 +207,27 @@ header a:hover {
     cursor: pointer
 }
 
+.upperBar {
+    display:flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+}
+.upperBar h3 {
+    line-height: 0.9em;
+}
+@media screen and (max-width: 510px) {
+    .upperBar {
+        flex-flow: column nowrap;
+    }
+    .upperBar h3 {
+        text-align: center;
+    }
+}
+
 .mainBtn {
-    font-size: 1.2em;
+    font-family: 'SUSE Mono', monospace;
+    font-size: 1.5em;
     color: var(--white);
     background-color: var(--pink);
     border: none;
@@ -118,30 +243,225 @@ header a:hover {
     box-shadow: 0px 5px 20px var(--dark-pink);
 }
 
+.secondaryBtn {
+    font-family: 'SUSE Mono', monospace;
+    font-size: 1.1em;
+    color: var(--white);
+    background-color: #0c0c0c00;
+    border: solid 1px var(--white);
+    width: fit-content;
+    height: fit-content;
+    padding: 7px 25px;
+    margin: 10px 0px;
+    transition: 0.2s;
+}
+.secondaryBtn:hover {
+    cursor: pointer;
+    background-color: var(--pink);
+    border: solid 1px var(--pink);
+    transform: translateY(-5px);
+    box-shadow: 0px 5px 20px var(--dark-pink);
+}
+
+.componentBtn {
+    font-family: 'SUSE Mono', monospace;
+    font-size: 1em;
+    color: var(--white);
+    background-color: #0c0c0c00;
+    border: solid 1px var(--white);
+    width: 100%;
+    padding: 7px 25px;
+    margin: 0px 0px;
+    transition: 0.2s;
+}
+.componentBtn:hover{
+    background-color: var(--pink);
+    border: solid 1px var(--pink);
+    cursor: pointer;
+    transform: translateY(-5px);
+    box-shadow: 0px 5px 20px var(--dark-pink);
+}
+.unavailable:hover {
+    background-color: var(--gray);
+    border: solid 1px var(--gray);
+    cursor: pointer;
+    transform: translateY(0px);
+    box-shadow: 0px 0px 0px var(--gray);
+    color: var(--off-white);
+}
+
 #kisch {
     font-size: 2.5em;
     font-family: 'Climate Crisis';
 }
 
-/* Hero Section */
+
+
+
+/* Side Nav ------------------------------------------------------------------------------------------------- Side Nav */
+
+#sideNavOverlay {
+    position: fixed;
+    z-index: 5;
+    width: 0vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0);
+}
+#sideNav {
+    position: fixed;
+    z-index: 6;
+    top: 0px;
+    bottom: 0px;
+    background-color: var(--dark-gray);
+    width: 0px;
+    overflow: hidden;
+    display: flex;
+    flex-flow: column nowrap;
+    padding: 0px 0px 0px 0px;
+    transition: 0.5s;
+}
+#sideNav a{
+    font-family: 'Bebas Neue';
+    font-size: 3.5em; 
+    letter-spacing: -1%;
+    font-family: 'Bebas Neue';
+    color: var(--pink);
+    text-decoration: none;
+}
+#sideNav a:hover{
+    color: var(--pink-highlight);
+}
+#openBtn{
+    display: none;
+}
+@media screen and (max-width: 510px) {
+    #openBtn {
+        display: block;
+    }
+    #links {
+        display:none
+    }
+}
+
+
+
+
+/* Shop Side Nav ------------------------------------------------------------------------------------------------- Shop Side Nav */
+
+#cartOverlay {
+    position: fixed;
+    z-index: 5;
+    width: 0vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0);
+}
+#cartSide {
+    position: fixed;
+    z-index: 6;
+    right: 0px;
+    top: 0px;
+    bottom: 0px;
+    background-color: var(--dark-gray);
+    width: 0px;
+    overflow: hidden;
+    display: flex;
+    flex-flow: column nowrap;
+    padding: 0px 0px 0px 0px;
+    transition: 0.5s;
+}
+#closeCart {
+    margin-left: 250px;
+    margin-top: 5px;
+}
+#smithsCart, #ultrakillCart, #tokyoCart {
+    display: flex;
+    gap: 10px;
+    width: 300px;
+    margin-top: 8px;
+}
+.cartBar {
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 10px;
+    align-items: center;
+}
+.cartInfo {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: space-between;
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+.cartInfo h6 {
+    font-size: 2em;
+    line-height: 0.9em;
+}
+.addCart{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'SUSE Mono', monospace;
+    font-size: 1em;
+    color: var(--white);
+    width: 250px;
+    margin: 0px 0px;
+}
+.addCart button {
+    background-color: #0c0c0c00;
+    border-radius: 50px;
+    color: var(--white);
+    border: solid 1px var(--white);
+    width: 25px;
+    height: 25px;
+    font-weight: bold;
+    transition: 0.2s;
+    cursor: pointer;
+}
+.addCart button:hover {
+    background-color: var(--white);
+    color: var(--black)
+}
+
+#total {
+    position: absolute;
+    bottom: 20px;
+    width: 290px;
+
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 10px;
+}
+#total h5{
+    line-height: 1em;
+}
+#total div {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+
+
+
+/* Hero Section ------------------------------------------------------------------------------------------------- Hero Section */
 
 #hero {
     position: relative;
     overflow: hidden;
+    margin-top: 63.5px;
 }
 #heroContainer {
     width: 70vw;
-    max-height: 500px;
+    max-height: 620px;
     float: right;
     overflow: hidden;
-    display: flex;
-    align-items: center;
 }
 #heroContainer img{
     width: 100%;
 }
 #heroAside {
-    padding-top: 50px;
+    padding-top: 70px;
     height: 100%;
     position: absolute;
     padding-left: 30px;
@@ -150,7 +470,19 @@ header a:hover {
     justify-content: center;
     gap: 40px;
 }
-#heroText h1, h2 {
+#heroText {
+    animation-name: slide-in;
+    animation-duration: 0.5s;
+}
+@keyframes slide-in{
+    from {
+        transform: translateY(50px);
+    }
+    to {
+        transform: translateX(0px);
+    }
+}
+#heroText h1 {
     line-height: 0.95em;
     background-color: var(--black);
     display: inline;
@@ -161,23 +493,121 @@ header a:hover {
     text-align: left;
 }
 
-/* Carousel */
+/* Responsive Hero ------------------------------------------------ */ 
+
+#hero h2 {
+    display: none;
+}
+@media screen and (max-width: 970px) {
+    #heroContainer {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        max-height: 720px;
+    }
+    #heroContainer img {
+        min-width: 970px;
+        width: 100%;
+        height: 100%;
+    }
+    #heroAside {
+        padding-top: 20px;
+        padding-right: 30px;
+    }
+    #hero h1 {
+        display:none;
+    }
+    #hero h2 {
+        text-align: center;
+        display: block;
+        line-height: 1.1em;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    #hero h2 span {
+        background-color: var(--black);
+    }
+    #heroText p {
+        margin: 20px auto 0px auto;
+        width: 60%;
+        text-align: center;
+        background-color: var(--black);
+    }
+    .mainBtn {
+        width: fit-content;
+        padding: 7px 25px;
+        margin: 10px 0px;
+        transition: 0.2s;
+        margin: 0px auto;
+    }
+}
+@media screen and (max-width: 450px) {
+    #hero h2 {
+        font-size: 4em;
+    }
+    #heroContainer {
+        width: 100%;
+    }
+    #heroAside{
+        padding-top: 0px;
+    }
+}
+
+/* Banner ------------------------------------------------------------------------------------------------- Banner */
+
+#container {
+    width: 100%;
+    margin-top: 30px;
+    position: relative;
+    overflow: hidden;
+    white-space: nowrap;
+}
+#container .bannerScroll {
+    background: var(--pink);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: fit-content;
+    animation: loop 30s linear infinite;
+}
+.fade {
+    width: 100%;
+    position: absolute;
+    background: linear-gradient(
+        90deg,
+        var(--pink),
+        transparent 30%,
+        transparent 90%,
+        var(--pink),
+    );
+    inset: 0;
+}
+@keyframes loop {
+    0% {transform: translateX(0%);}
+    100% {transform: translateX(-46%);}
+}
+.bannerText {
+    display: block;
+    align-items: center;
+    color: var(--black);
+    padding: 5px;
+    margin: 5px;
+    white-space: nowrap;
+} 
+
+.bannerText b {
+    color: var(--black);
+    text-decoration: underline overline dashed;
+    text-underline-offset: 0.25em;
+    font-weight: bolder;
+}
+
+
+/* Carousel ------------------------------------------------------------------------------------------------- Carousel */
 
 #carouselSection {
     position: relative;
     padding: 60px 30px 0px 30px
-}
-.item{
-    display: flex;
-    flex-flow: row nowrap;
-
-    gap: 15px;
-}
-.itemInfo{
-    display:flex;
-    flex-flow: column nowrap;
-    justify-content: space-between;
-    width: 200px;
 }
 #carousel{
 
@@ -191,27 +621,31 @@ header a:hover {
     overflow-x: scroll;
     scrollbar-width: none;
 }
-.carouselBtn {
-    font-size: 1em;
-    color: var(--white);
-    background-color: #0c0c0c00;
-    border: solid 1px var(--white);
-    width: 100%;
-    padding: 7px 25px;
-    margin: 10px 0px;
-    transition: 0.2s;
-}
-.carouselBtn:hover{
-    background-color: var(--pink);
-    border: solid 1px var(--pink);
-    cursor: pointer;
-    transform: translateY(-5px);
-    box-shadow: 0px 5px 20px var(--dark-pink);
-}
 #carousel h5 {
     line-height: 0.8em;
 }
-/* Carousel arrows */ 
+#carousel hr {
+    margin: 3px 0px 3px 0px;
+}
+#carousel s {
+    font-size: 0.7em;
+    color: var(--off-white);
+}
+.item{
+    display: flex;
+    flex-flow: row nowrap;
+    cursor: pointer;
+
+    gap: 15px;
+}
+.itemInfo{
+    display:flex;
+    flex-flow: column nowrap;
+    justify-content: space-between;
+    width: 250px;
+}
+
+/* Carousel arrows ------------------------------------------------ */ 
 .arrowBtn {
     width: 30px;
 }
@@ -231,3 +665,327 @@ header a:hover {
     overflow: visible;
 }
 
+/* Responsive Carousel ------------------------------------------------ */ 
+
+@media screen and (max-width: 580px) {
+    .item{
+        display: flex;
+        flex-flow: column nowrap;
+
+        gap: 15px;
+    }
+    .itemInfo {
+        height: 250px;
+    }
+    #leftArrow{
+        top: 380px;
+    }
+    #rightArrow{
+        top: 380px;
+    }
+}
+
+
+
+
+/* About article ------------------------------------------------------------------------------------------------- About article */
+
+#about {
+    position:relative;
+    margin-top: 60px;
+    height: 700px;
+    overflow: hidden;
+}
+.textureContainer {
+    height: 100%;
+}
+.textureContainer img {
+    height: 100%;
+}
+.aboutContent {
+    position: absolute;
+    height: 100%;
+    display:flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 0px 30px;
+    gap: 30px;
+}
+.logo {
+    font-size: 7em;
+    font-family: 'Climate Crisis';
+    color: var(--pink);
+}
+.aboutText {
+    background-color: var(--black);
+    padding: 20px;
+    font-size: 1.1em;
+    max-width: 800px;
+}
+@media screen and (max-width:570px) {
+    #about {
+        position:relative;
+        margin-top: 60px;
+        height: 900px;
+        overflow: hidden;
+    } 
+    .logo {
+        font-size: 6em;
+    }
+    .aboutText {
+        font-size: 1em;
+    }
+}
+@media screen and (max-width:380px) {
+    .logo {
+        font-size: 5em;
+    }
+}
+
+/* Old events ------------------------------------------------------------------------------------------------- Old events */
+
+#events {
+    margin-top: 70px;
+}
+
+#eventGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 0px;
+    margin-top: 15px;
+}
+#twentyThree {
+    grid-row-start: 2;
+}
+#twentyTwo {
+    grid-row-start: 2;
+}
+
+.eventInfo {
+    display: flex;
+    flex-flow:column nowrap; 
+    justify-content: flex-end;
+    align-items: center;
+    background-color: hsla(0, 0%, 5%, 0.50);
+    position:absolute;
+    padding: 30px;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    transition: 0.5s;
+    cursor: pointer
+}
+.eventInfo h2 {
+    color: var(--white);
+    background-color: var(--black);
+    padding: 7px 20px;
+    height: fit-content;
+    width: fit-content;
+    transition: all 0.5s;
+}
+.eventInfo:hover {
+    padding: 150px 30px;
+    background-color: hsla(0, 0%, 5%, 0);
+}
+.eventInfo:hover h2 {
+    color: var(--pink);
+}
+.eventInfo:hover button {
+    background-color: var(--black);
+    transition: 0.4s;
+}
+.eventInfo:hover button:hover {
+    background-color: var(--pink);
+}
+#eventGrid img{
+    width: 100%;
+}
+#eventGrid span{
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+}
+
+/* Adaptive Old Events ------------------------------------------------ */ 
+
+@media screen and (max-width: 815px) {
+    #eventGrid span{
+        height: 400px;
+    }
+    .eventInfo h2 {
+        font-size: 3.5em;
+    }
+    .eventInfo:hover {
+        padding: 120px 30px;
+    }
+}
+@media screen and (max-width: 860px) {
+    .eventInfo h2 {
+        font-size: 2.7em;
+    }
+    .eventInfo:hover {
+        padding: 120px 30px;
+    }
+}
+@media screen and (max-width: 580px) {
+    .eventInfo h2 {
+        font-size: 5em;
+    }
+    #eventGrid span{
+        height: 350px;
+    }
+    #eventGrid {
+        display: flex;
+        flex-flow: column nowrap;
+        gap:0px;
+    }
+    .eventInfo {
+        display: flex;
+        flex-flow:column nowrap; 
+        justify-content: center;
+        align-items: center;
+        background-color: hsla(0, 0%, 5%, 0.50);
+    }
+}
+@media screen and (max-width: 440px) {
+    .eventInfo h2 {
+        font-size: 3.5em;
+    }
+}
+
+
+
+
+/* Forms ------------------------------------------------------------------------------------------------- Forms */
+
+#newsletterForm {
+    margin-top: 25px;
+    margin-bottom: 7px;
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 7px;
+}
+#newsletter {
+    background-color: var(--black);
+    color: var(--white);
+    border: solid 1px var(--white);
+    width: 380px;
+    padding: 7px;
+    font-family: 'SUSE Mono', monospace;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: -2%;
+    color: var(--white);
+}
+#newsletterSubmit {
+    background-color: var(--pink);
+    border: 0px;
+    padding: 7px 20px;
+    font-family: 'SUSE Mono', monospace;
+    width: fit-content;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: -2%;
+    color: var(--white);
+}
+@media screen and (max-width:404px){
+    #newsletterForm {
+        flex-flow: column nowrap;
+    }
+    #newsletterSubmit, #newsletter {
+        width: 100%;
+        text-align: center;
+    }
+}
+#deny {
+    color: var(--deny);
+}
+
+
+
+/* Shop ------------------------------------------------------------------------------------------------- Shop */
+
+.product{
+    display: flex;
+    flex-flow: column nowrap;
+    cursor: pointer;
+    width: 250px;
+
+    gap: 15px;
+}
+.productInfo{
+    display:flex;
+    flex-flow: column nowrap;
+    justify-content: space-between;
+    height: 250px;
+}
+#productStore{
+    margin-left: auto;
+    margin-right: auto;
+    width: fit-content;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+
+    padding: 15px
+}
+@media screen and (max-width: 1628px) {#productStore{grid-template-columns: repeat(5, 1fr);}}
+@media screen and (max-width: 1356px) {#productStore{grid-template-columns: repeat(4, 1fr);}}
+@media screen and (max-width: 1088px) {#productStore{grid-template-columns: repeat(3, 1fr);}}
+@media screen and (max-width: 818px) {#productStore{grid-template-columns: repeat(2, 1fr);}}
+@media screen and (max-width: 552px) {#productStore{grid-template-columns: repeat(1, 1fr);}}
+
+#productStore h5 {
+    line-height: 0.8em;
+}
+#productStore hr {
+    margin: 3px 0px 3px 0px;
+}
+#productStore s {
+    font-size: 0.7em;
+    color: var(--off-white);
+}
+
+.addBtn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font-family: 'SUSE Mono', monospace;
+    height: 36.5px;
+    font-size: 1em;
+    color: var(--white);
+    background-color: var(--pink);
+    border: solid 1px var(--pink);
+    width: 250px;
+    padding: 7px 25px;
+    margin: 0px 0px;
+    transition: 0.2s;
+    cursor: auto;
+}
+.addBtn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 5px 20px var(--dark-pink);
+}
+.addBtn button {
+    background-color: #0c0c0c00;
+    border-radius: 50px;
+    color: var(--white);
+    border: solid 1px var(--white);
+    width: 25px;
+    height: 25px;
+    font-weight: bold;
+    transition: 0.2s;
+    cursor: pointer;
+}
+.addBtn button:hover {
+    background-color: var(--white);
+    color: var(--black)
+}

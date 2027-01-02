@@ -6,22 +6,36 @@
     <meta name="author" content="Diogo Moita e Dariya Kryvoshey">
     <meta name="description" content="Kisch é uma loja de música, vendendo todos os tipos de produtos, desde CDs a Vinis.">
     <meta name="keywords" content="musica, music, vinil, vinyl, CD, store, online, event">
-    <title>Kisch</title>
+    <title>KISCH</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/KischFavicon.ico">
 </head>
 <body>
     <!--Header + navbar of the website-->
     <header>
-
-        <a id="kisch" href="#kisch">КИШ</a>
+        <a href="javascript:void(0)" id="openBtn" onclick="openNav()"><img src="images/hamburger.svg" height="35px" alt=""></a>
+        <a id="kisch" href="index.html">КИШ</a>
         <nav>
-            <a href="kijam.html">KИJAM</a>
-            <a href="loja.html">LOJA</a>
-            <a href="contacto.html">CONTACTO</a>
+            <section id="links">
+                <a href="kijam.html">KИJAM</a>
+                <a href="loja.html">LOJA</a>
+                <a href="contacto.html">CONTACTO</a>
+            </section>
             <a onclick="openCart()"><img src="images/shopping-cart.svg" height="35px" alt="Shopping Cart Icon"></a>
         </nav>
 
     </header>
+
+    <aside id="sideNavOverlay">
+        <section id="sideNav">
+            <a href="javascript:void(0)" id="closeBtn" onclick="closeNav()"><img src="images/close.svg" height="35px" alt=""></a>
+            <div>
+                <a href="kijam.html">KИJAM</a>
+                <a href="loja.html">LOJA</a>
+                <a href="contacto.html">CONTACTO</a>
+            </div>
+        </section>
+    </aside>
 
     <!--Main body-->
 
@@ -38,6 +52,7 @@
                 <section id="heroText">
                     <h1>O NOVO EVENTO QUE REÚNE TODA</h1><br>
                     <h1>A TUA MÚSICA FAVORITA</h1>
+                    <h2><span>O NOVO EVENTO QUE REÚNE TODA A TUA MÚSICA FAVORITA</span></h2>
                     <p>Descobre mais sobre o KИJAM, incluindo vendedores, música e muito mais do que podes esperar!</p>
                 </section>
                 <button class="mainBtn">JUNTA-TE</button>
@@ -45,13 +60,37 @@
 
         </section>
 
+        <!-- Banner -->
+         <section id='container'> 
+            <span class="bannerScroll">
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+                <p class="bannerText">Na <b>1º COMPRA</b> obtenha 20% de desconto!</p>
+            </span>
+            <span class=></span>
+        </section>
+
         <!-- Carousel -->
         <section id="carouselSection">
+           
+            <section class="upperBar">
+                <h3>Em Destaque</h3>
+                <button class="secondaryBtn" onclick="location.href = 'loja.html'">VER MAIS ></button>
+            </section>
 
-            <h3>Em Destaque</h3>
 
-            <input class="arrowBtn" id="leftArrow" type="image" src="images/arrow.svg" onclick="scrollToLeft()"/>
-            <input class="arrowBtn" id="rightArrow" type="image" src="images/arrow.svg" onclick="scrollToRight()"/>
+            <input class="arrowBtn" id="leftArrow" type="image" src="images/arrow.svg" onclick="scrollToLeft()" alt="navegar carrossel para a esquerda">
+            <input class="arrowBtn" id="rightArrow" type="image" src="images/arrow.svg" onclick="scrollToRight()" alt="navegar carrossel para a direita"/>
 
             <nav id="carousel">
 
@@ -70,8 +109,9 @@
                             <hr>
                             <p>VINIL – Rock</p>
                             <hr>
+                            <h6>26,99€</h6>
                             <div>
-                                <button class="carouselBtn">COMPRAR</button>
+                                <button class="componentBtn">COMPRAR</button>
                             </div>
                         </div>
                     </aside>
@@ -81,20 +121,22 @@
                 <!-- item 2 -->
                 <span class="item">
 
-                    <img src="images/smiths.jpg" alt="capa do álbum 'The Smiths'" height="250px">
+                    <img src="images/Ultrakill.jpg" alt="capa do álbum 'Ultrakill: Infinite Hyperdeath'" height="250px">
 
                     <aside class="itemInfo">
                         <div>
-                            <em><h5>The Smiths</h5></em>
-                            <p>The Smiths</p>
+                            <em><h5>ULTRAKILL</h5></em>
+                            <p style="color: var(--pink)"><b>INFINITE HYPERDEATH</b></p>
+                            <p>Heaven Pierce Her</p>
                         </div>
                         <div>
-                            <small>20 de fevereiro de 1984</small>
+                            <small>11 de setembro de 2020</small>
                             <hr>
-                            <p>VINIL – Rock</p>
+                            <p>VINIL – Rock Experimental</p>
                             <hr>
+                            <h6><s>26,99€</s>19,99€</h6>
                             <div>
-                                <button class="carouselBtn">COMPRAR</button>
+                                <button class="componentBtn">COMPRAR</button>
                             </div>
                         </div>
                     </aside>
@@ -104,20 +146,21 @@
                 <!-- item 3 -->
                 <span class="item">
 
-                    <img src="images/smiths.jpg" alt="capa do álbum 'The Smiths'" height="250px">
+                    <img src="images/Lamp2.jpg" alt="capa do álbum 'Tokyo Utopia Tsushin'" height="250px">
 
                     <aside class="itemInfo">
                         <div>
-                            <em><h5>The Smiths</h5></em>
-                            <p>The Smiths</p>
+                            <em><h5>TOKYO UTOPIA TSUSHIN</h5></em>
+                            <p>Lamp</p>
                         </div>
                         <div>
-                            <small>20 de fevereiro de 1984</small>
+                            <small>9 de fevereiro de 2010</small>
                             <hr>
-                            <p>VINIL – Rock</p>
+                            <p>2 VINIS – Pop</p>
                             <hr>
+                            <h6>49,99€</h6>
                             <div>
-                                <button class="carouselBtn">COMPRAR</button>
+                                <button class="componentBtn">COMPRAR</button>
                             </div>
                         </div>
                     </aside>
@@ -127,20 +170,21 @@
                 <!-- item 4 -->
                 <span class="item">
 
-                    <img src="images/smiths.jpg" alt="capa do álbum 'The Smiths'" height="250px">
+                    <img src="images/OncleJazz.jpg" alt="capa do álbum 'Oncle Jazz'" height="250px">
 
                     <aside class="itemInfo">
                         <div>
-                            <em><h5>The Smiths</h5></em>
-                            <p>The Smiths</p>
+                            <em><h5>ONCLE JAZZ</h5></em>
+                            <p>Men I trust</p>
                         </div>
                         <div>
-                            <small>20 de fevereiro de 1984</small>
+                            <small>13 de setembro de 2019</small>
                             <hr>
-                            <p>VINIL – Rock</p>
+                            <p>VINIL – Jazz</p>
                             <hr>
+                            <h6>26,99€</h6>
                             <div>
-                                <button class="carouselBtn">COMPRAR</button>
+                                <button class="componentBtn">COMPRAR</button>
                             </div>
                         </div>
                     </aside>
@@ -150,20 +194,45 @@
                 <!-- item 5 -->
                 <span class="item">
 
-                    <img src="images/smiths.jpg" alt="capa do álbum 'The Smiths'" height="250px">
+                    <img src="images/RadioHead.jpg" alt="capa do álbum 'OK Computer'" height="250px">
 
                     <aside class="itemInfo">
                         <div>
-                            <em><h5>The Smiths</h5></em>
-                            <p>The Smiths</p>
+                            <em><h5>OK COMPUTER</h5></em>
+                            <p>Radiohead</p>
                         </div>
                         <div>
-                            <small>20 de fevereiro de 1984</small>
+                            <small>21 de maio de 1997</small>
                             <hr>
-                            <p>VINIL – Rock</p>
+                            <p>VINIL – Rock Alternativo</p>
                             <hr>
+                            <h6>26,99€</h6>
                             <div>
-                                <button class="carouselBtn">COMPRAR</button>
+                                <button class="componentBtn">COMPRAR</button>
+                            </div>
+                        </div>
+                    </aside>
+
+                </span>
+
+                <!-- item 6 -->
+                <span class="item">
+
+                    <img src="images/Lamp.jpg" alt="capa do álbum 'Lamp Phantasma'" height="250px">
+
+                    <aside class="itemInfo">
+                        <div>
+                            <em><h5>Lamp Phantasma</h5></em>
+                            <p>Lamp</p>
+                        </div>
+                        <div>
+                            <small>3 de dezembro de 2008</small>
+                            <hr>
+                            <p>VINIL – Jazz Pop</p>
+                            <hr>
+                            <h6>26,99€</h6>
+                            <div>
+                                <button class="componentBtn">COMPRAR</button>
                             </div>
                         </div>
                     </aside>
@@ -173,9 +242,115 @@
 
         </section>
 
+        <!-- About section -->
+
+        <article id="about">
+
+
+            <span class="aboutContent">
+                <div class="logo">КИШ</div>
+                <p class="aboutText">A КИШ (pronunciada QUICHE) nasceu do sonho de tornar acessível todos os tipo de música aos nossos clientes, desde o Pop que passa em todos os rádios, a música verdadeiramente escondida. A nossa plataforma não permite apenas a venda de Vinis, CDs e cassetes, mas também crescemos o suficiente para conseguir criar o nosso próprio evento através do KИJAM. Encontra toda a nossa mercadoria, tal como falar com vendedores independentes e ouvir música nunca antes ouvida que pode tornar-se a tua música preferida do ano. Para descobrir mais vê a página sobre nós.</p>
+                <button class="mainBtn">DESCOBRE MAIS</button>
+            </span>
+    
+
+            <span class="textureContainer">
+                <img src="images/Texture.webp">
+            </span>
+
+        </article>
+
+        <!-- Old events -->
+
+        <article id="events">
+
+            <section class="upperBar margin">
+                <h3>Eventos</h3>
+                <button class="secondaryBtn">VER MAIS ></button>
+            </section>
+
+            <nav id="eventGrid">
+                <span id="twentyFive">
+                    <div class="eventInfo">
+                        <h2>KИJAM 2025</h2>
+                        <button class="secondaryBtn">DESCOBRE MAIS ></button>
+                    </div>
+                    <img src="images/kijam2025.jpg">
+                </span>
+                <span id="twentyFour">
+                    <div class="eventInfo">
+                        <h2>KИJAM 2024</h2>
+                        <button class="secondaryBtn">DESCOBRE MAIS ></button>
+                    </div>
+                    <img src="images/kijam2023.jpg">
+                </span>
+                <span id="twentyThree">
+                    <div class="eventInfo">
+                        <h2>KИJAM 2023</h2>
+                        <button class="secondaryBtn">DESCOBRE MAIS ></button>
+                    </div>
+                    <img src="images/kijam2023.jpg">
+                </span>
+                <span id="twentyTwo">
+                    <div class="eventInfo">
+                        <h2>KИJAM 2022</h2>
+                        <button class="secondaryBtn">DESCOBRE MAIS ></button>
+                    </div>
+                    <img src="images/kijam2025.jpg">
+                </span>
+            </nav>
+
+        </article>
+
     </main>
 
+    <!-- Footer -->
+
+    <footer>
+        
+        <section id="footerGrid">
+
+            <span id="newsletterSpan">
+                <h3>Mantém-te atualizado</h3>
+                <form id="newsletterForm" onsubmit="return false">
+                    <input type="text" id="newsletter" placeholder="O teu e-mail">
+                    <input type="submit" id="newsletterSubmit" value="SUBMETER" onclick="validateNewsletter()">
+                </form> 
+                <small id="validation"></small>
+                <span id="logoLinks">
+                    <a href="youtube.com"><img src="images/youtube.svg" alt="youtube" width="45px"></a>
+                    <a href="twitter.com"><img src="images/twitter.svg" alt="twitter" width="47px"></a>
+                    <a href="instagram.com"><img src="images/instagram.svg" alt="instagram" width="40px"></a>
+                    <a href="tiktok.com"><img src="images/tiktok.svg" alt="tiktok" width="35px"></a>
+                    <a href="facebook.com"><img src="images/facebook.svg" alt="facebook" width="40px"></a>
+                    <a href="linkedin.com"><img src="images/linkedin.svg" alt="linkedin" width="35px"></a>
+                </span>
+            </span>
+            <nav id="quickLinks" class="footerLinks">
+                <p><b>Páginas</b></p>
+                <a href="kijam.html">KИJAM</a>
+                <a href="loja.html">LOJA</a>
+                <a href="contacto.html">CONTACTO</a>
+            </nav>
+            <nav id="company" class="footerLinks">
+                <p><b>КИШ</b></p>
+                <a href="">Sobre Nós</a>
+                <a href="">Blog</a>
+                <a href="">Trabalhar Connosco</a>
+                <a href="">Termos de Serviço</a>
+            </nav>
+            <nav id="outros" class="footerLinks">
+                <p><b>Outros</b></p>
+                <a href="">404</a>
+                <a href="">Reportar Problemas</a>
+                <a href="">Licença</a>
+            </nav>
+            
+        </section>
+
+    </footer>
 
     <script src="main.js"></script>
+    <script src="carousel.js"></script>
 </body>
 </html>

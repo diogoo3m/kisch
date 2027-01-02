@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Diogo Moita e Dariya Kryvoshey">
+    <meta name="description" content="Kisch é uma loja de música, vendendo todos os tipos de produtos, desde CDs a Vinis.">
+    <meta name="keywords" content="musica, music, vinil, vinyl, CD, store, online, event">
+    <title>KISCH</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/KischFavicon.ico">
+</head>
+<body>
+    <!--Header + navbar of the website-->
+    <header>
+        <a href="javascript:void(0)" id="openBtn" onclick="openNav()"><img src="images/hamburger.svg" height="35px" alt=""></a>
+        <a id="kisch" href="index.html">КИШ</a>
+        <nav>
+            <section id="links">
+                <a href="kijam.html">KИJAM</a>
+                <a href="loja.html">LOJA</a>
+                <a href="contacto.html">CONTACTO</a>
+            </section>
+            <a href="javascript:void(0)" onclick="openCart()"><img src="images/shopping-cart.svg" height="35px" alt="Shopping Cart Icon"></a>
+        </nav>
+
+    </header>
+
+    <aside id="sideNavOverlay">
+        <section id="sideNav">
+            <a href="javascript:void(0)" onclick="closeNav()"><img src="images/close.svg" height="35px" alt=""></a>
+            <div>
+                <a href="kijam.html">KИJAM</a>
+                <a href="loja.html">LOJA</a>
+                <a href="contacto.html">CONTACTO</a>
+            </div>
+        </section>
+    </aside>
+
+    <!--cartOverlay-->
+
+    <aside id="cartOverlay">
+
+        <section id="cartSide">
+            <a href="javascript:void(0)" id="closeCart" onclick="closeCart()"><img src="images/close.svg" height="35px" alt=""></a>
+            <section id="smithsCart">
+                    <img src="images/smiths.jpg" width="100px" height="100%">
+
+                <aside class="cartInfo">
+                    <div class="cartBar">
+                        <h6>The Smiths</h6>
+                        <a href="javascript:void(0)" onclick="productRemove(0)"><img src="images/trash.svg" height="20px" alt="remove Item"></a>
+                    </div>
+
+                    <div class="addCart">
+                        <button onclick="productAdd(0, -1)">-</button>
+                        <div class="smithsQuantity">0</div>
+                        <button onclick="productAdd(0, 1)">+</button>
+                        <span id="smithsTotal">€26.99</span>
+                    </div>
+                </aside>
+            </section>
+
+
+            <section id="ultrakillCart">
+                    <img src="images/Ultrakill.jpg" width="100px" height="100%">
+
+                <aside class="cartInfo">
+                    <div class="cartBar">
+                        <h6>Ultrakill</h6>
+                        <a href="javascript:void(0)" onclick="productRemove(1)"><img src="images/trash.svg" height="20px" alt="remove Item"></a>
+                    </div>
+
+                    <div class="addCart">
+                        <button onclick="productAdd(1, -1)">-</button>
+                        <div class="ultrakillQuantity">0</div>
+                        <button onclick="productAdd(1, 1)">+</button>
+                        <span id="ultrakillTotal">€26.99</span>
+                    </div>
+                </aside>
+            </section>
+
+
+            <section id="tokyoCart">
+                <img src="images/Lamp2.jpg" width="100px" height="100%">
+
+                <aside class="cartInfo">
+                    <div class="cartBar">
+                        <h6>Tokyo Utop...</h6>
+                        <a href="javascript:void(0)" onclick="productRemove(2)"><img src="images/trash.svg" height="20px" alt="remove Item"></a>
+                    </div>
+
+                    <div class="addCart">
+                        <button onclick="productAdd(2, -1)">-</button>
+                        <div class="tokyoQuantity">0</div>
+                        <button onclick="productAdd(2, 1)">+</button>
+                        <span id="tokyoTotal">€26.99</span>
+                    </div>
+                </aside>
+            </section>
+
+            <span id="total">
+                <div>
+                    <p>Total do pedido:</p>
+                    <h5 id="totalPrice">0.00€</h5>
+                </div>
+                <button class="componentBtn">SUBMETER PEDIDO</button>
+            </span>
+        </section>
+    </aside>
+
+    <!--Main body-->
+
+    <main>
+
+        <nav id="productStore">
+
+            <!-- product 1 -->
+            <span class="product">
+
+                <img src="images/smiths.jpg" alt="capa do álbum 'The Smiths'" height="250px">
+
+                <aside class="productInfo">
+                    <div>
+                        <em><h5>The Smiths</h5></em>
+                        <p>The Smiths</p>
+                    </div>
+                    <div>
+                        <small>20 de fevereiro de 1984</small>
+                        <hr>
+                        <p>VINIL – Rock</p>
+                        <hr>
+                        <h6>26,99€</h6>
+                        <div>
+                            <button class="componentBtn" id="smithsBtn" onclick="productAdd(0, 1)">COMPRAR</button>
+                            <span class="addBtn" id="smithsAddBtn">
+                                <button onclick="productAdd(0, -1)">-</button>
+                                <div class="smithsQuantity">0</div>
+                                <button onclick="productAdd(0, 1)">+</button>
+                            </span>
+                        </div>
+                    </div>
+                </aside>
+
+            </span>
+
+            <!-- product 2 -->
+            <span class="product">
+
+                <img src="images/Ultrakill.jpg" alt="capa do álbum 'Ultrakill: Infinite Hyperdeath'" height="250px">
+
+                <aside class="productInfo">
+                    <div>
+                        <em><h5>ULTRAKILL</h5></em>
+                        <p style="color: var(--pink)"><b>INFINITE HYPERDEATH</b></p>
+                        <p>Heaven Pierce Her</p>
+                    </div>
+                    <div>
+                        <small>11 de setembro de 2020</small>
+                        <hr>
+                        <p>VINIL – Rock Experimental</p>
+                        <hr>
+                        <h6><s>26,99€</s>19,99€</h6>
+                        <div>
+                            <button class="componentBtn" id="ultrakillBtn" onclick="productAdd(1, 1)">COMPRAR</button>
+                            <span class="addBtn" id="ultrakillAddBtn">
+                                <button onclick="productAdd(1, -1)">-</button>
+                                <div class="ultrakillQuantity">0</div>
+                                <button onclick="productAdd(1, 1)">+</button>
+                            </span>
+                        </div>
+                    </div>
+                </aside>
+
+            </span>
+
+            <!-- product 3 -->
+            <span class="product">
+
+                <img src="images/Lamp2.jpg" alt="capa do álbum 'Tokyo Utopia Tsushin'" height="250px">
+
+                <aside class="productInfo">
+                    <div>
+                        <em><h5>TOKYO UTOPIA TSUSHIN</h5></em>
+                        <p>Lamp</p>
+                    </div>
+                    <div>
+                        <small>9 de fevereiro de 2010</small>
+                        <hr>
+                        <p>2 VINIS – Pop</p>
+                        <hr>
+                        <h6>49,99€</h6>
+                        <div>
+                            <button class="componentBtn" id="tokyoBtn" onclick="productAdd(2, 1)">COMPRAR</button>
+                            <span class="addBtn" id="tokyoAddBtn">
+                                <button onclick="productAdd(2, -1)">-</button>
+                                <div class="tokyoQuantity">0</div>
+                                <button onclick="productAdd(2, 1)">+</button>
+                            </span>
+                        </div>
+                        </div>
+                    </div>
+                </aside>
+
+            </span>
+
+            <!-- product 4 -->
+            <span class="product">
+
+                <img src="images/OncleJazz.jpg" alt="capa do álbum 'Oncle Jazz'" height="250px">
+
+                <aside class="productInfo">
+                    <div>
+                        <em><h5>ONCLE JAZZ</h5></em>
+                        <p>Men I trust</p>
+                    </div>
+                    <div>
+                        <small>13 de setembro de 2019</small>
+                        <hr>
+                        <p>VINIL – Jazz</p>
+                        <hr>
+                        <h6>26,99€</h6>
+                        <div>
+                            <button class="componentBtn unavailable">INDISPONIVEL</button>
+                        </div>
+                    </div>
+                </aside>
+
+            </span>
+
+            <!-- product 5 -->
+            <span class="product">
+
+                <img src="images/RadioHead.jpg" alt="capa do álbum 'OK Computer'" height="250px">
+
+                <aside class="productInfo">
+                    <div>
+                        <em><h5>OK COMPUTER</h5></em>
+                        <p>Radiohead</p>
+                    </div>
+                    <div>
+                        <small>21 de maio de 1997</small>
+                        <hr>
+                        <p>VINIL – Rock Alternativo</p>
+                        <hr>
+                        <h6>26,99€</h6>
+                        <div>
+                            <button class="componentBtn unavailable">INDISPONIVEL</button>
+                        </div>
+                    </div>
+                </aside>
+
+            </span>
+
+            <!-- product 6 -->
+            <span class="product">
+
+                <img src="images/Lamp.jpg" alt="capa do álbum 'Lamp Phantasma'" height="250px">
+
+                <aside class="productInfo">
+                    <div>
+                        <em><h5>Lamp Phantasma</h5></em>
+                        <p>Lamp</p>
+                    </div>
+                    <div>
+                        <small>3 de dezembro de 2008</small>
+                        <hr>
+                        <p>VINIL – Jazz Pop</p>
+                        <hr>
+                        <h6>26,99€</h6>
+                        <div>
+                            <button class="componentBtn unavailable">INDISPONIVEL</button>
+                        </div>
+                    </div>
+                </aside>
+
+            </span>
+
+            <!-- product 7 -->
+            <span class="product">
+
+                <img src="images/OncleJazz.jpg" alt="capa do álbum 'Oncle Jazz'" height="250px">
+
+                <aside class="productInfo">
+                    <div>
+                        <em><h5>ONCLE JAZZ</h5></em>
+                        <p>Men I trust</p>
+                    </div>
+                    <div>
+                        <small>13 de setembro de 2019</small>
+                        <hr>
+                        <p>VINIL – Jazz</p>
+                        <hr>
+                        <h6>26,99€</h6>
+                        <div>
+                            <button class="componentBtn unavailable">INDISPONIVEL</button>
+                        </div>
+                    </div>
+                </aside>
+
+            </span>
+
+            <!-- product 8 -->
+            <span class="product">
+
+                <img src="images/RadioHead.jpg" alt="capa do álbum 'OK Computer'" height="250px">
+
+                <aside class="productInfo">
+                    <div>
+                        <em><h5>OK COMPUTER</h5></em>
+                        <p>Radiohead</p>
+                    </div>
+                    <div>
+                        <small>21 de maio de 1997</small>
+                        <hr>
+                        <p>VINIL – Rock Alternativo</p>
+                        <hr>
+                        <h6>26,99€</h6>
+                        <div>
+                            <button class="componentBtn unavailable">INDISPONIVEL</button>
+                        </div>
+                    </div>
+                </aside>
+
+            </span>
+
+            <!-- product 9 -->
+            <span class="product">
+
+                <img src="images/Lamp.jpg" alt="capa do álbum 'Lamp Phantasma'" height="250px">
+
+                <aside class="productInfo">
+                    <div>
+                        <em><h5>Lamp Phantasma</h5></em>
+                        <p>Lamp</p>
+                    </div>
+                    <div>
+                        <small>3 de dezembro de 2008</small>
+                        <hr>
+                        <p>VINIL – Jazz Pop</p>
+                        <hr>
+                        <h6>26,99€</h6>
+                        <div>
+                            <button class="componentBtn unavailable">INDISPONIVEL</button>
+                        </div>
+                    </div>
+                </aside>
+
+            </span>
+
+            <!-- product 10 -->
+            <span class="product">
+
+                <img src="images/OncleJazz.jpg" alt="capa do álbum 'Oncle Jazz'" height="250px">
+
+                <aside class="productInfo">
+                    <div>
+                        <em><h5>ONCLE JAZZ</h5></em>
+                        <p>Men I trust</p>
+                    </div>
+                    <div>
+                        <small>13 de setembro de 2019</small>
+                        <hr>
+                        <p>VINIL – Jazz</p>
+                        <hr>
+                        <h6>26,99€</h6>
+                        <div>
+                            <button class="componentBtn unavailable">INDISPONIVEL</button>
+                        </div>
+                    </div>
+                </aside>
+
+            </span>
+
+            <!-- product 11 -->
+            <span class="product">
+
+                <img src="images/RadioHead.jpg" alt="capa do álbum 'OK Computer'" height="250px">
+
+                <aside class="productInfo">
+                    <div>
+                        <em><h5>OK COMPUTER</h5></em>
+                        <p>Radiohead</p>
+                    </div>
+                    <div>
+                        <small>21 de maio de 1997</small>
+                        <hr>
+                        <p>VINIL – Rock Alternativo</p>
+                        <hr>
+                        <h6>26,99€</h6>
+                        <div>
+                            <button class="componentBtn unavailable">INDISPONIVEL</button>
+                        </div>
+                    </div>
+                </aside>
+
+            </span>
+
+            <!-- product 12 -->
+            <span class="product">
+
+                <img src="images/Lamp.jpg" alt="capa do álbum 'Lamp Phantasma'" height="250px">
+
+                <aside class="productInfo">
+                    <div>
+                        <em><h5>Lamp Phantasma</h5></em>
+                        <p>Lamp</p>
+                    </div>
+                    <div>
+                        <small>3 de dezembro de 2008</small>
+                        <hr>
+                        <p>VINIL – Jazz Pop</p>
+                        <hr>
+                        <h6>26,99€</h6>
+                        <div>
+                            <button class="componentBtn unavailable">INDISPONIVEL</button>
+                        </div>
+                    </div>
+                </aside>
+
+            </span>
+        </nav>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+        
+        <section id="footerGrid">
+
+            <span id="newsletterSpan">
+                <h3>Mantém-te atualizado</h3>
+                <form id="newsletterForm" onsubmit="return false">
+                    <input type="text" id="newsletter" placeholder="O teu e-mail">
+                    <input type="submit" id="newsletterSubmit" value="SUBMETER" onclick="validateNewsletter()">
+                </form> 
+                <small id="validation"></small>
+                <span id="logoLinks">
+                    <a href="youtube.com"><img src="images/youtube.svg" alt="youtube" width="45px"></a>
+                    <a href="twitter.com"><img src="images/twitter.svg" alt="twitter" width="47px"></a>
+                    <a href="instagram.com"><img src="images/instagram.svg" alt="instagram" width="40px"></a>
+                    <a href="tiktok.com"><img src="images/tiktok.svg" alt="tiktok" width="35px"></a>
+                    <a href="facebook.com"><img src="images/facebook.svg" alt="facebook" width="40px"></a>
+                    <a href="linkedin.com"><img src="images/linkedin.svg" alt="linkedin" width="35px"></a>
+                </span>
+            </span>
+            <nav id="quickLinks" class="footerLinks">
+                <p><b>Páginas</b></p>
+                <a href="kijam.html">KИJAM</a>
+                <a href="loja.html">LOJA</a>
+                <a href="contacto.html">CONTACTO</a>
+            </nav>
+            <nav id="company" class="footerLinks">
+                <p><b>КИШ</b></p>
+                <a href="">Sobre Nós</a>
+                <a href="">Blog</a>
+                <a href="">Trabalhar Connosco</a>
+                <a href="">Termos de Serviço</a>
+            </nav>
+            <nav id="outros" class="footerLinks">
+                <p><b>Outros</b></p>
+                <a href="">404</a>
+                <a href="">Reportar Problemas</a>
+                <a href="">Licença</a>
+            </nav>
+            
+        </section>
+
+    </footer>
+
+    <script src="shop.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
